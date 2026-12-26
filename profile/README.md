@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="https://github.com/MEGAN-3-0.png?size=200" alt="Megan Labs iridescent glass emblem" width="120" />
+  <a href="https://github.com/MEGAN-3-0/.github/blob/main/assets/megan-footer.mp4">
+    <img src="https://raw.githubusercontent.com/MEGAN-3-0/.github/main/assets/megan-footer.gif" alt="Megan Labs animated logo" width="720" />
+  </a>
   <h1>Megan Labs</h1>
   <p><strong>Independent research into modular, multimodal and embodied intelligence.</strong></p>
 </div>
