@@ -1,0 +1,8 @@
+{
+  "name": "Megan Labs Research CI",
+  "description": "CPU-only Markdown lint and redacted secret scanning with read-only permissions.",
+  "categories": [
+    "Markdown",
+    "Continuous integration"
+  ]
+}
