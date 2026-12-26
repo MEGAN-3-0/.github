@@ -1,7 +1,7 @@
 <div align="center">
   <img src="https://github.com/MEGAN-3-0.png?size=200" alt="Megan Labs iridescent glass emblem" width="120" />
   <h1>Megan Labs</h1>
-  <p>Independent research into modular, multimodal and embodied intelligence.</p>
+  <p><strong>Independent research into modular, multimodal and embodied intelligence.</strong></p>
 </div>
 
 ## Our research direction
